@@ -1,0 +1,19 @@
+node_modules
+.next
+dist
+out
+
+# Python virtual environments and caches
+prediction-engine/.venv/
+__pycache__/
+*.py[cod]
+
+# Environment specific files
+.env
+.env.local
+btc-prediction-app/.env.local
+prediction-engine/.env
+
+# Build artifacts
+*.log
+.DS_Store
